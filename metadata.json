@@ -1,0 +1,8 @@
+{
+  "name": "Linguo AI",
+  "description": "A Duolingo-style language learning app powered by Gemini. Experience AI-generated lessons with high-quality custom visuals for every question.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
